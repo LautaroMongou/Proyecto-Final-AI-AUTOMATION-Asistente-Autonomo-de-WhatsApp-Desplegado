@@ -348,15 +348,3 @@ Las pruebas 2, 3 y 4 corrieron sobre versiones anteriores del mismo workflow. En
 3. **Planilla:** pestañas `Horarios_disponibles` (`dia, horario, modalidad, cupos_libres`), `Conversaciones` y `Pendientes_profe`, con los encabezados que muestran las capturas.
 4. **FAQ:** ajustar la ruta del nodo *Leer FAQ de las clases* al archivo `documento/faq-clases-de-musica.md` (incluido en esta carpeta) y correr el workflow desde **Cargar documento base**.
 5. Publicar el workflow y mandar consultas a `POST /webhook/consultas-clases` con `canal`, `nombre`, `contacto` y `mensaje`.
-
----
-
-## Checklist de entrega
-
-- [x] La carpeta contiene el `.json` del workflow exportado desde n8n.
-- [x] El README explica el caso de negocio, el ROI y la justificación de la automatización ([sección 1](#1-caso-de-negocio-y-roi)).
-- [x] El README justifica el modelo (nube) y la base vectorial (Supabase + pgvector) ([secciones 4](#4-modelo-nube-vs-local) y [5](#5-vector-store-y-embeddings)).
-- [x] El README explica por qué hace falta un AI Agent con RAG y no una consulta estática ([sección 3](#3-por-qué-un-ai-agent-con-rag-y-no-un-nodo-de-ia-simple)).
-- [x] El system prompt está completo en un bloque de código ([sección 7](#7-system-prompt-completo)).
-- [x] Hay capturas del canvas y de ejecuciones reales en `/capturas` ([sección 8](#8-pruebas-realizadas)).
-- [x] El workflow tiene dos entradas (Webhook + Google Sheets), RAG con Supabase, un AI Agent y caminos explícitos de manejo de errores.
